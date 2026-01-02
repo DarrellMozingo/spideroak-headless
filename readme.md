@@ -1,3 +1,16 @@
+Details
+=======
+
+Forked from https://github.com/jandebleser/spideroak.
+
+Not fully working on Synology DSM 7.3.2-86009. As-is, it gets an SSL error trying to sign into SpiderOak:
+
+```
+Failure: OpenSSL.SSL.Error: [('SSL routines', 'tls_process_server_certificate', 'certificate verify failed')]
+```
+
+Abandoning for now and just mounting shares onto the local laptop for SpiderOak to backup that way.
+
 Usage
 =====
 
